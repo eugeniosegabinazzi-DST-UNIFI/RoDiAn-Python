@@ -1,0 +1,16 @@
+RoDiAn // Kinematic and dynamic stability analysis of discrete blocks in masonry and
+engineered rock structures, from 3D point clouds (Python version).
+
+Copyright (C) 2025–2026 Eugenio Segabinazzi, Università degli Studi di Firenze.
+All rights reserved.
+
+RoDiAn is free to use for non-commercial purposes, under the terms in LICENSE.txt. It is
+distributed only from its GitHub releases page, and comes without any warranty.
+
+The method is described in: Segabinazzi E, Salvatici T, Gigli G, Riquelme AJ, Intrieri E
+(2026). RoDiAn: A Tool for Kinematic and Dynamic Stability Analysis of Discrete Blocks in
+Masonry and Engineered Rock Structures. Rock Mechanics and Rock Engineering.
+https://doi.org/10.1007/s00603-026-05805-4 (see CITATION.cff).
+
+The app also contains third-party software under its own licences, among them Qt (GNU LGPL
+v3.0): see THIRD_PARTY_NOTICES.md and the licenses folder.

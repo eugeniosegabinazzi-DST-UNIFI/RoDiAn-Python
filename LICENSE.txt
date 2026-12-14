@@ -1,0 +1,32 @@
+RoDiAn 2.0.0 for Windows: licence
+
+Copyright (C) 2025-2026 Eugenio Segabinazzi, Università degli Studi di Firenze.
+All rights reserved.
+
+1. Use. You may install and use RoDiAn free of charge for non-commercial purposes: research,
+   teaching and non-profit work. You may publish the results and reports it produces; please
+   cite the paper in point 6. Commercial use, including paid consultancy, needs the author's
+   written permission (eugenio.segabinazzi@unifi.it).
+
+2. Distribution. RoDiAn is distributed only from its GitHub releases page
+   (https://github.com/eugeniosegabinazzi-DST-UNIFI/RoDiAn-Python/releases). You may not
+   redistribute, sell or rent it; point others to that page instead.
+
+3. Changes. You may not modify, decompile or reverse-engineer RoDiAn, except as point 4 or
+   applicable law allows.
+
+4. Third-party components. RoDiAn contains third-party software under its own licences
+   (THIRD_PARTY_NOTICES.md and the licenses folder). This licence does not limit your rights
+   under those licences. In particular, you may replace the Qt and PySide6 libraries and
+   reverse-engineer RoDiAn to debug such a replacement (GNU LGPL v3.0).
+
+5. Example data. The example blocks installed with RoDiAn are under the same terms.
+
+6. Citation. Segabinazzi E, Salvatici T, Gigli G, Riquelme AJ, Intrieri E (2026). RoDiAn: A Tool
+   for Kinematic and Dynamic Stability Analysis of Discrete Blocks in Masonry and Engineered
+   Rock Structures. Rock Mechanics and Rock Engineering.
+   https://doi.org/10.1007/s00603-026-05805-4
+
+7. No warranty. RoDiAn is provided "as is", without warranty of any kind, express or implied.
+   The authors are not liable for any damage arising from its use. Its results are model
+   estimates and do not replace an engineer's assessment.

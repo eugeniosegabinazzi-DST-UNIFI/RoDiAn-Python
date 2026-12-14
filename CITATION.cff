@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: >-
+  If you use RoDiAn, please cite the article below (the method) and, if useful,
+  this software.
+type: software
+title: "RoDiAn (Python version)"
+abstract: >-
+  Rockfall susceptibility (kinematic analysis, KSI) and stability (volume, sliding
+  area, safety factor) of discrete blocks on heritage facades and rock structures,
+  from 3D point clouds. Python version of the MATLAB RoDiAn app, usable without a
+  MATLAB licence.
+authors:
+  - family-names: Segabinazzi
+    given-names: Eugenio
+    affiliation: "Università degli Studi di Firenze"
+license-url: "https://github.com/eugeniosegabinazzi-DST-UNIFI/RoDiAn-Python/blob/main/LICENSE.txt"
+repository-artifact: "https://github.com/eugeniosegabinazzi-DST-UNIFI/RoDiAn-Python/releases"
+version: "2.0.0"
+date-released: "2026-12-15"
+keywords:
+  - rockfall
+  - kinematic analysis
+  - stability analysis
+  - point cloud
+  - heritage facades
+  - masonry
+preferred-citation:
+  type: article
+  title: >-
+    RoDiAn: A Tool for Kinematic and Dynamic Stability Analysis of Discrete Blocks
+    in Masonry and Engineered Rock Structures
+  authors:
+    - family-names: Segabinazzi
+      given-names: Eugenio
+    - family-names: Salvatici
+      given-names: Teresa
+    - family-names: Gigli
+      given-names: Giovanni
+    - family-names: Riquelme
+      given-names: Adrián J.
+    - family-names: Intrieri
+      given-names: Emanuele
+  journal: "Rock Mechanics and Rock Engineering"
+  year: 2026
+  doi: "10.1007/s00603-026-05805-4"
